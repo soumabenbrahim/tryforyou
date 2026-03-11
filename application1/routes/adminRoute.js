@@ -1,0 +1,10 @@
+const express=require('express')
+const {createAdmin,getAllAdmin,getAdminById,updateAdmin,deletAdmin } = require("../controllers/adminController")
+const upload = require('../midelwarres/upload')
+const router=express.Router()
+router.post('/add',upload.single('image'),createAdmin)
+router.get('/getall',getAllAdmin)
+router.get('/getbyid/:id',getAdminById)
+router.patch('/update/:id',upload.single('image'),updateAdmin)
+router.delete('/delete/:id',deletAdmin)
+module.exports=router

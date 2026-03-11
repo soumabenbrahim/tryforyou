@@ -1,0 +1,16 @@
+const express=require ("express")
+const validateAttribut=require('../midelwarres/validateAttribute')
+const router=express.Router()
+const {register,login,logOut,getProfil,updateUserProfil,forgetPassword,resetpassword,verify,updatePassword}=require("../controllers/userController")
+const upload = require("../midelwarres/upload")
+router.post('/add',register)
+router.post('/login',login)
+router.post('/logout',logOut)
+router.get('/getprofil/:id',getProfil)
+router.put('/update/:id',upload.single("image"),updateUserProfil)
+router.post('/forgetpassword',forgetPassword)
+router.post('/resetpassword/:token',resetpassword)
+router.get('/verify/:code',verify)
+router.put('/modifier/:id',validateAttribut(["password","newpassword"]),updatePassword)
+module.exports=router
+

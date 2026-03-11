@@ -1,0 +1,14 @@
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\bin\Debug\net8.0\mini projet ds.exe
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\bin\Debug\net8.0\mini projet ds.deps.json
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\bin\Debug\net8.0\mini projet ds.runtimeconfig.json
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\bin\Debug\net8.0\mini projet ds.dll
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\bin\Debug\net8.0\mini projet ds.pdb
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.AssemblyInfoInputs.cache
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.AssemblyInfo.cs
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.csproj.CoreCompileInputs.cache
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.dll
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\refint\mini projet ds.dll
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.pdb
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\mini projet ds.genruntimeconfig.cache
+C:\Users\soumaya\OneDrive\Bureau\ds_problem_solving\mini projet ds\mini projet ds\obj\Debug\net8.0\ref\mini projet ds.dll

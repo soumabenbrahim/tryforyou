@@ -1,0 +1,10 @@
+const express=require('express')
+const {createFacture,getAllFacture,getFactureById,updateFacture,deletFacture} = require("../controllers/factureController")
+const upload = require('../midelwarres/upload')
+const router=express.Router()
+router.post('/add',createFacture)
+router.get('/getall',getAllFacture)
+router.get('/getbyid/:id',getFactureById)
+router.patch('/update/:id',updateFacture)
+router.delete('/delete/:id',deletFacture)
+module.exports=router

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D598A47F-3CA3-4C1A-94B2-CB4F026B0539}|mini projet ds\\mini projet ds.csproj|c:\\users\\soumaya\\onedrive\\bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D598A47F-3CA3-4C1A-94B2-CB4F026B0539}|mini projet ds\\mini projet ds.csproj|solutionrelative:mini projet ds\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D598A47F-3CA3-4C1A-94B2-CB4F026B0539}|mini projet ds\\mini projet ds.csproj|c:\\users\\soumaya\\onedrive\\bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\rational.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D598A47F-3CA3-4C1A-94B2-CB4F026B0539}|mini projet ds\\mini projet ds.csproj|solutionrelative:mini projet ds\\rational.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D598A47F-3CA3-4C1A-94B2-CB4F026B0539}|mini projet ds\\mini projet ds.csproj|c:\\users\\soumaya\\onedrive\\bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\simplexe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D598A47F-3CA3-4C1A-94B2-CB4F026B0539}|mini projet ds\\mini projet ds.csproj|solutionrelative:mini projet ds\\simplexe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "simplexe.cs",
+              "DocumentMoniker": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\simplexe.cs",
+              "RelativeDocumentMoniker": "mini projet ds\\simplexe.cs",
+              "ToolTip": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\simplexe.cs",
+              "RelativeToolTip": "mini projet ds\\simplexe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T11:12:37.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rational.cs",
+              "DocumentMoniker": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\Rational.cs",
+              "RelativeDocumentMoniker": "mini projet ds\\Rational.cs",
+              "ToolTip": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\Rational.cs",
+              "RelativeToolTip": "mini projet ds\\Rational.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T09:24:58.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\Program.cs",
+              "RelativeDocumentMoniker": "mini projet ds\\Program.cs",
+              "ToolTip": "C:\\Users\\soumaya\\OneDrive\\Bureau\\ds_problem_solving\\mini projet ds\\mini projet ds\\Program.cs",
+              "RelativeToolTip": "mini projet ds\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T09:17:02.299Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

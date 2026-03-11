@@ -1,0 +1,10 @@
+const express=require('express')
+const {createCustomer,getAllCustomer,getCustomerById,updateCustomer,deletCustomer}  = require("../controllers/customerController")
+const upload = require('../midelwarres/upload')
+const router=express.Router()
+router.post('/add',upload.single('picture'),createCustomer)
+router.get('/getall',getAllCustomer)
+router.get('/getbyid/:id',getCustomerById)
+router.patch('/update/:id',upload.single('picture'),updateCustomer)
+router.delete('/delete/:id',deletCustomer)
+module.exports=router

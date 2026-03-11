@@ -1,0 +1,10 @@
+const express=require('express')
+const {createprovider,getAllProvider,getProviderById,deletProvider,updateProvider } = require("../controllers/providerController")
+const upload = require('../midelwarres/upload')
+const router=express.Router()
+router.post('/add',upload.single('picture'),createprovider)
+router.get('/getall',getAllProvider)
+router.get('/getbyid/:id',getProviderById)
+router.patch('/update/:id',upload.single('picture'),updateProvider)
+router.delete('/delete/:id',deletProvider)
+module.exports=router

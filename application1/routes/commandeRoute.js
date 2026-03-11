@@ -1,0 +1,10 @@
+const express=require('express')
+const {createCommande,getAllCommande,getCommandeById,updateCommande,deletCommande} = require("../controllers/commandeController")
+const upload = require('../midelwarres/upload')
+const router=express.Router()
+router.post('/add',createCommande)
+router.get('/getall',getAllCommande)
+router.get('/getbyid/:id',getCommandeById)
+router.patch('/update/:id',updateCommande)
+router.delete('/delete/:id',deletCommande)
+module.exports=router
